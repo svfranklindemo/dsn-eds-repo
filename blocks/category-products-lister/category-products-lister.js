@@ -7,7 +7,7 @@ import {
   getLanguage,
 } from '../../scripts/utils.js';
 
-const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/fetch-product-information";
+const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/fetch-product-information";
 const AUTHOR_GRAPHQL_BASE = '/graphql/execute.json/dsn-eds-configuration/';
 const DEFAULT_GRAPHQL_QUERY_NAME = 'productsListByPath';
 

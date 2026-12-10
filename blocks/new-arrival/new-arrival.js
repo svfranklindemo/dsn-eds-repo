@@ -3,7 +3,7 @@ import { isAuthorEnvironment, normalizeCategoryValue } from "../../scripts/scrip
 import { getEnvironmentValue, getHostname } from "../../scripts/utils.js";
 
 const AUTHOR_GRAPHQL_BASE = "/graphql/execute.json/dsn-eds-configuration/";
-const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/fetch-product-information";
+const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/fetch-product-information";
 const DEFAULT_GRAPHQL_QUERY_NAME = "productsListByPath";
 
 // Query name comes from the project's placeholders sheet (key: query-name);

@@ -5,7 +5,7 @@ import { getEnvironmentValue, getHostname } from "../../scripts/utils.js";
 import { label } from "../../scripts/dom-helpers.js";
 
 const AUTHOR_GRAPHQL_ENDPOINT = "/graphql/execute.json/dsn-eds-configuration/";
-const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/fetch-product-information";
+const PUBLISH_GRAPHQL_PROXY_ENDPOINT = "https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/fetch-product-information";
 
 // Strict fallback defaults (Original Non-Binji queries)
 const DEFAULT_DETAIL_QUERY = "productDescriptionByPathAndSKU";
