@@ -12,7 +12,7 @@ const FALLBACK_PRODUCT = {
 };
 
 const AUTHOR_PRODUCT_ENDPOINT = '/graphql/execute.json/secur-financial/product-card-information';
-const PUBLISH_PRODUCT_ENDPOINT = 'https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/secure-financial-product-card-information';
+const PUBLISH_PRODUCT_ENDPOINT = 'https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/secure-financial-product-card-information';
 const PUBLISH_ENVIRONMENT = 'p189874-e1977911';
 let productCardApiConfigPromise;
 
